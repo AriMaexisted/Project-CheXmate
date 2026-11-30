@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bcgckb6bpx448"]
+
+[ext_resource type="Script" uid="uid://dfe0i10qi2btp" path="res://scenes/space/space.gd" id="1_2482y"]
+
+[node name="Space" type="Control" unique_id=1508082877]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -950.0
+offset_bottom = -950.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2482y")
+
+[node name="TileColor" type="ColorRect" parent="." unique_id=2020663708]
+layout_mode = 0
+offset_right = 50.0
+offset_bottom = 50.0
