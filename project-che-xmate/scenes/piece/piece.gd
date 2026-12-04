@@ -8,9 +8,10 @@ enum {CAPTMOVE, CAPTURING, MOVING}
 @export var pieceEnemy = [2]
 
 @export var firstMoveDifference = true
-@export var firstMove = [[0, -2, SLIDING, MOVING]]
+@export var firstMove = [[0, 2, SLIDING, MOVING]]
 
-@export var possibleMoves = [[0,-1, SLIDING, MOVING], [1,-1,SLIDING, CAPTURING], [-1,-1,SLIDING, CAPTURING]]
+@export var possibleMoves = [[0,1, SLIDING, MOVING], [1,1,SLIDING, CAPTURING], [-1,1,SLIDING, CAPTURING]]
+#@export var possibleMoves = []
 
 @export var moveCredit = 1
 
@@ -18,7 +19,7 @@ enum {CAPTMOVE, CAPTURING, MOVING}
 
 var movesMade = 0
 var capturesMade = 0
-var boardPosition = Vector2(6,0)
+var boardPosition = Vector2(0,1)
 
 var mouseOnTop = false
 
@@ -39,7 +40,7 @@ func _process(delta: float) -> void:
 		if Input.is_action_just_released("MB1"):
 			held = false
 			size /= 1.5
-			position = Vector2(0*50+200, 6*50+200)
+			position =  Global.boardPosToGlobalPos(boardPosition.x,boardPosition.y )
 			
 		if Input.is_action_pressed("MB1"):
 			position = get_global_mouse_position() - offset
@@ -60,3 +61,4 @@ func _on_mouse_entered() -> void:
 
 func _on_mouse_exited() -> void:
 	mouseOnTop = false
+	

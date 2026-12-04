@@ -30,3 +30,8 @@ func arrayToText(array: Array):
 	return "[" + ", ".join(array) + "]"
 	
 	
+@export var ROWS = 8
+@export var COLS = 8
+
+func boardPosToGlobalPos(x,y):
+	return Vector2( (x*50+200), ((COLS-1-y)*50+200) )
