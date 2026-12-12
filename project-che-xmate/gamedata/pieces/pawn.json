@@ -1,0 +1,13 @@
+{
+    "name": "Pawn",
+    "hasFirstMove": true,
+    "firstMoves": [
+        {"type": 0, "row": 0, "col": 2, "canJump": false, "canCapture": false, "canMove": true}
+    ],
+    "possibleMoves": [
+        {"type": 0, "row":  0, "col": 1, "canJump": false, "canCapture": false, "canMove": true},
+        {"type": 0, "row":  1, "col": 1, "canJump": false, "canCapture": true,  "canMove": false},
+        {"type": 0, "row": -1, "col": 1, "canJump": false, "canCapture": true,  "canMove": false}
+    ],
+    "moveCredit": 1
+}

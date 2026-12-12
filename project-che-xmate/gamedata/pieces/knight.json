@@ -1,0 +1,16 @@
+{
+    "name": "Knight",
+    "hasFirstMove": false,
+    "firstMoves": null,
+    "possibleMoves": [
+        {"type": 0, "row":   1, "col":  2, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   2, "col":  1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   1, "col": -2, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   2, "col": -1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -1, "col": -2, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -2, "col": -1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -1, "col":  2, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -2, "col":  1, "canJump": true, "canCapture": true, "canMove": true}
+    ],
+    "moveCredit": 1
+}

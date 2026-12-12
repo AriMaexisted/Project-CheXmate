@@ -1,0 +1,16 @@
+{
+    "name": "Bishop",
+    "hasFirstMove": false,
+    "firstMoves": null,
+    "possibleMoves": [
+        {"type": 0, "angle":  45, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle": 135, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle": 225, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle": 315, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle":  90, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle": 180, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle": 270, "range":null, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "angle": 360, "range":null, "canJump": true, "canCapture": true, "canMove": true}
+    ],
+    "moveCredit": 1
+}

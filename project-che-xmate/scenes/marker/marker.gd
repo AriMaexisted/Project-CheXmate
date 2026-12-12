@@ -7,7 +7,6 @@ var mouseOnTop = false
 @export var boardPos = null
 
 func _process(delta: float) -> void:
-	print([mouseOnTop, Input.is_action_just_pressed("MB1"), Global.pieceInFocus])
 	if(mouseOnTop && Input.is_action_just_released("MB1") && Global.pieceInFocus):
 		Global.pieceInFocus.position = position
 		killMarkers.emit(boardPos)

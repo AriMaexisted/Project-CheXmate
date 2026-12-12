@@ -1,0 +1,105 @@
+{
+    "name": "Standard",
+    "pieces":[
+        "Pawn",
+        "Bishop",
+        "Knight",
+        "Rook",
+        "Queen",
+        "King"
+    ],
+    "board" :[
+        [-4,-3,-2,-5,-6,-2,-3,-4],
+        [-1,-1,-1,-1,-1,-1,-1,-1],
+        [ 0, 0, 0, 0, 0, 0, 0, 0],
+        [ 0, 0, 0, 0, 0, 0, 0, 0],
+        [ 0, 0, 0, 0, 0, 0, 0, 0],
+        [ 0, 0, 0, 0, 0, 0, 0, 0],
+        [ 0, 0, 0, 0, 0, 0, 0, 0],
+        [ 0, 0, 0, 0, 0, 0, 0, 0],
+        [ 1, 1, 1, 1, 1, 1, 1, 1],        
+        [ 4, 3, 2, 5, 6, 2, 3, 4]
+    ],
+    "rules" : [
+        {"name": "Promotion",
+            "condition": {
+                "when": "After",
+                "trigger": [["Pawn",0],["Row",7]],
+                "response": ["Promotion", ["Bishop","Knight","Rook","Queen"]]
+            },
+            "notation" : ["Position","=","Result"]
+        },
+
+        {"name":"White King Side Castle",
+            "condition":{
+                "when": "Before",
+                "trigger": ["And",
+                    [["King",1],["MovesMade",0]],
+                    [["Rook",1],["And",[
+                        ["MovesMade",0],
+                        ["Position",[0,7]]
+                    ]]]
+                ],
+                "response":["And",
+                    ["Move", [["King",0,4],0,6]],
+                    ["Move", [["Rook",0,7],0,5]]
+                ]
+            },
+            "notation": "O-O"
+        },
+        
+        {"name":"White Queen Side Castle",
+            "condition":{
+                "when": "Before",
+                "trigger": ["And",
+                    [["King",1],["MovesMade",0]],
+                    [["Rook",1],["And",[
+                        ["MovesMade",0],
+                        ["Position",[0,0]]
+                    ]]]
+                ],
+                "response":["And",
+                    ["Move", [["King",0,4],0,2]],
+                    ["Move", [["Rook",0,0],0,3]]
+                ]
+            },
+            "notation":"O-O-O"
+        },
+
+        {"name":"Black King Side Castle",
+            "condition":{
+                "when": "Before",
+                "trigger": ["And",
+                    [["King",1],["MovesMade",0]],
+                    [["Rook",1],["And",[
+                        ["MovesMade",0],
+                        ["Position",[7,7]]
+                    ]]]
+                ],
+                "response":["And",
+                    ["Move", [["King",7,4],7,6]],
+                    ["Move", [["Rook",7,7],7,5]]
+                ]
+            },
+            "notation": "O-O"
+        },
+        
+        {"name":"Black Queen Side Castle",
+            "condition":{
+                "when": "Before",
+                "trigger": ["And",
+                    [["King",1],["MovesMade",0]],
+                    [["Rook",1],["And",[
+                        ["MovesMade",0],
+                        ["Position",[7,0]]
+                    ]]]
+                ],
+                "response":["And",
+                    ["Move", [["King",7,4],7,2]],
+                    ["Move", [["Rook",7,0],7,3]]
+                ]
+            },
+            "notation":"O-O-O"
+        }   
+    ]
+}

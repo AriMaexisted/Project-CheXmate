@@ -30,6 +30,7 @@ var held = false
 signal showPossible(possible: Array)
 
 func _process(delta: float) -> void:
+	Global.debugPrint(movesMade, Global.DEBUG)
 	if(mouseOnTop || held):
 		if Input.is_action_just_pressed("MB1"):
 			offset = Vector2(get_global_mouse_position().x-position.x, get_global_mouse_position().y-position.y)
@@ -47,7 +48,7 @@ func _process(delta: float) -> void:
 			held = true
 
 func showPossibleMoves():
-	var msg = possibleMoves
+	var msg = possibleMoves.duplicate()
 	if(movesMade == 0):
 		for move in firstMove:
 			msg.append(move)

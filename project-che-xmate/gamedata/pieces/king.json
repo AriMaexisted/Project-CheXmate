@@ -1,0 +1,16 @@
+{
+    "name": "King",
+    "hasFirstMove": false,
+    "firstMoves": null,
+    "possibleMoves": [
+        {"type": 0, "row":   0, "col":  1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   0, "col": -1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   1, "col":  0, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -1, "col":  0, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   1, "col":  1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":   1, "col": -1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -1, "col":  1, "canJump": true, "canCapture": true, "canMove": true},
+        {"type": 0, "row":  -1, "col": -1, "canJump": true, "canCapture": true, "canMove": true}
+    ],
+    "moveCredit": 1
+}
