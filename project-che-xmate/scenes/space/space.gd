@@ -1,9 +1,9 @@
-extends Control
+class Space extends Control
 
-@export var boardPosition: Variant
+@export var boardPosition: String
 @export var currentPiece: Control
 
-@onready var tile = $TileColor
+@onready var tile = $TileColor	
 
 func getBoardPosition():
 	return boardPosition

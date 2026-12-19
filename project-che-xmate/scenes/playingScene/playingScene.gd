@@ -12,14 +12,18 @@ var possibleSpaces = []
 var spaces = []
 
 func _ready() -> void:
+	
+	Global.ROWS = Global.boardData.get("board").size()
+	print(Global.boardData.get("board").size())
+	print(Global.boardData.get("board").values()[0])
+	
+	
 	for row in range(Global.ROWS):
-		spaces.append([])
-		for col in range(Global.COLS):
+		for col in range(Global.boardData.get("board").values()[row].size()):
 			var space = spacePath.instantiate()
 			add_child(space)
-			space.position = Vector2(row*50+200, col*50+200)
+			space.position = Vector2(col*50+200, row*50+200)
 			space.setTileColor(Color(0,0,0) if (row+col)%2==1 else Color(1,1,1))
-			spaces[row].append(space)
 	var piece = piecePath.instantiate()
 	add_child(piece)
 	piece.showPossible.connect(_on_piece_show_possible)

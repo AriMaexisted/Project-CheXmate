@@ -30,7 +30,6 @@ var held = false
 signal showPossible(possible: Array)
 
 func _process(delta: float) -> void:
-	Global.debugPrint(movesMade, Global.DEBUG)
 	if(mouseOnTop || held):
 		if Input.is_action_just_pressed("MB1"):
 			offset = Vector2(get_global_mouse_position().x-position.x, get_global_mouse_position().y-position.y)

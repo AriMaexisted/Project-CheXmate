@@ -8,6 +8,8 @@ var pieceInFocus = null
 @export var showWarning = true
 @export var showDebug = true
 
+@export var boardData = null
+
 enum {CRITICAL, WARNING, DEBUG}
 
 func debugPrint(msg, level):
